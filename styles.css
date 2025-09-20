@@ -1,0 +1,53 @@
+/* styling for DigitalCV */
+
+body {
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  line-height: 2;
+  color: hsl(49, 82%, 51%);
+  background-color: #384ca3;
+}
+
+/* styling for h1*/
+h1 {
+  font-family: Georgia, monospace;
+  font-size: 2.5rem;
+  text-align: center;
+  text-shadow: 5px 5px 8px hsl(49, 82%, 51%);
+}
+
+/* styling for h2 */
+h2 {
+  font-family: Georgia, monospace;
+  font-weight: 800;
+}
+
+/* styling for h3*/
+h3 {
+  font-family: Georgia, monospace;
+  font-weight: 400;
+}
+
+/* styling for p*/
+p {
+  font-size: 1rem;
+}
+
+/* styling for a */
+
+a {
+  text-align: center;
+  text-decoration: none;
+  color: hsl(118, 93%, 38%);
+}
+
+/* styling for tables */
+
+table {
+  font-size: 1rem;
+}
+
+/*styling for form */
+form {
+  font-size: 1rem;
+}
